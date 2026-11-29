@@ -16,7 +16,7 @@ The course consists of 12 modules:
 |---|---|---|
 | 1 | Network Design | Completed |
 | 2 | Cloud and Virtualization | Completed |
-| 3 | Number Systems | Not Started |
+| 3 | Number Systems | Completed |
 | 4 | Ethernet Switching | Not Started |
 | 5 | Network Layer | Not Started |
 | 6 | IPv4 Address Structure | Not Started |
@@ -132,6 +132,44 @@ This module covered cloud services, cloud deployment models, dedicated servers, 
 
 ---
 
+### 3. Number Systems
+
+**Documentation:** [module-03-number-systems.md](./modules/module-03-number-systems.md)
+
+This module covered binary, decimal, and hexadecimal number systems and their use in networking, including IPv4 and IPv6 address representations.
+
+#### Topics Covered
+
+- Binary and decimal numbering systems
+- Bits and bytes
+- IPv4 addresses and 32-bit structure
+- Four 8-bit IPv4 octets
+- Binary positional values (128 through 1)
+- Binary-to-decimal conversion
+- Decimal-to-binary conversion
+- Dotted-decimal IPv4 notation
+- Hexadecimal (base 16)
+- Hexadecimal digits 0–9 and A–F
+- Hexadecimal-to-binary conversion
+- Decimal-to-hexadecimal and hexadecimal-to-decimal conversion
+- IPv6 128-bit addresses
+- IPv6 hextets
+- Hexadecimal representation of Ethernet MAC addresses
+
+#### Important Concepts
+
+| Concept | Description |
+|---|---|
+| Binary | Base-2 numbering system using 0 and 1. |
+| Bit | A single binary digit. |
+| Octet | An 8-bit section of an IPv4 address. |
+| IPv4 | A 32-bit address commonly written as four decimal octets. |
+| Hexadecimal | Base-16 numbering system using 0–9 and A–F. |
+| Hextet | An IPv6 segment of 16 bits, represented by four hexadecimal digits. |
+| IPv6 | A 128-bit address represented using 32 hexadecimal digits. |
+
+---
+
 ## Skills Developed
 
 ### Network Design
@@ -142,6 +180,12 @@ This module covered cloud services, cloud deployment models, dedicated servers, 
 - Understanding packet switching
 - Understanding QoS and congestion
 - Understanding network security requirements
+
+### Number Systems and Addressing
+
+- Converting binary, decimal, and hexadecimal values
+- Understanding IPv4 octets and dotted-decimal notation
+- Understanding IPv6 hexadecimal notation and hextets
 
 ### Network Addressing
 
@@ -178,7 +222,7 @@ networking-devices-and-initial-configuration/
 
 **Status:** In Progress
 
-I completed Modules 1 and 2 and documented the topics covered in individual Markdown files.
+I completed Modules 1, 2, and 3 and documented the topics covered in individual Markdown files.
 
 This course is helping me develop foundational knowledge in:
 
