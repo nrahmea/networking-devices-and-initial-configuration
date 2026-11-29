@@ -1,1 +1,150 @@
-# networking-devices-and-initial-configuration
+# Networking Devices and Initial Configuration
+
+This repository documents my learning journey through **Cisco Networking Academy's Networking Devices and Initial Configuration** course.
+
+The course covers networking devices, network design, addressing, Ethernet switching, network-layer concepts, Cisco IOS, configuration, and troubleshooting.
+
+I created these notes to consolidate what I learned, document important networking concepts, and build a foundation for further studies in networking, IT infrastructure, system administration, and cloud computing.
+
+---
+
+## Course Overview
+
+The course consists of 12 modules:
+
+| Module | Topic | Status |
+|---|---|---|
+| 1 | Network Design | Completed |
+| 2 | Cloud and Virtualization | Not Started |
+| 3 | Number Systems | Not Started |
+| 4 | Ethernet Switching | Not Started |
+| 5 | Network Layer | Not Started |
+| 6 | IPv4 Address Structure | Not Started |
+| 7 | Address Resolution | Not Started |
+| 8 | IP Addressing Services | Not Started |
+| 9 | Transport Layer | Not Started |
+| 10 | The Cisco IOS Command Line | Not Started |
+| 11 | Build a Small Cisco Network | Not Started |
+| 12 | ICMP | Not Started |
+
+---
+
+## Modules
+
+### 1. Network Design
+
+**Documentation:** [module-01-network-design.md](./modules/module-01-network-design.md)
+
+This module introduced reliable network design, the four characteristics of reliable networks, physical and logical addressing, and hierarchical network design.
+
+#### Topics Covered
+
+- Network architecture
+- Fault tolerance
+- Redundancy
+- Packet switching
+- Scalability
+- Quality of Service (QoS)
+- Network congestion
+- Network infrastructure security
+- Information security
+- Confidentiality, Integrity, and Availability (CIA)
+- Physical MAC addresses
+- Logical IP addresses
+- Network and host portions of IP addresses
+- Ethernet broadcasts
+- Hierarchical network design
+- Access layer
+- Distribution layer
+- Core layer
+- Wired and wireless Network Interface Cards (NICs)
+
+#### Important Concepts
+
+| Concept | Description |
+|---|---|
+| Fault Tolerance | Limits the impact of failures and enables recovery. |
+| Redundancy | Provides multiple paths to a destination. |
+| Packet Switching | Divides messages into packets that can be forwarded through a shared network. |
+| Scalability | Allows a network to expand without degrading service for existing users. |
+| QoS | Prioritizes traffic to help manage congestion and support time-sensitive communications. |
+| MAC Address | Physical address identifying a host. |
+| IP Address | Logical address assigned based on network location. |
+| Access Layer | Connects end-user devices to the network. |
+| Distribution Layer | Connects separate networks and controls traffic between layers. |
+| Core Layer | High-speed backbone that transports data between end networks. |
+
+#### Course Activities
+
+- View Wireless and Wired NIC Information
+- Identify and work with PC NICs
+- Identify and use System Tray network icons
+- Network design reflection
+
+---
+
+## Skills Developed
+
+### Network Design
+
+- Understanding network architecture
+- Understanding fault tolerance and redundancy
+- Understanding scalable network design
+- Understanding packet switching
+- Understanding QoS and congestion
+- Understanding network security requirements
+
+### Network Addressing
+
+- Distinguishing MAC and IP addresses
+- Understanding physical and logical addressing
+- Understanding network and host portions of IP addresses
+
+### Hierarchical Networking
+
+- Understanding the Access layer
+- Understanding the Distribution layer
+- Understanding the Core layer
+- Understanding how hierarchical design supports network growth
+
+---
+
+## Repository Structure
+
+```text
+networking-devices-and-initial-configuration/
+│
+├── README.md
+│
+└── modules/
+    └── module-01-network-design.md
+```
+
+---
+
+## Course Progress
+
+**Course:** Cisco Networking Academy – Networking Devices and Initial Configuration
+
+**Status:** In Progress
+
+I completed Module 1: Network Design and documented the topics covered in an individual Markdown file.
+
+This course is helping me develop foundational knowledge in:
+
+- Networking
+- Network design
+- Network addressing
+- Ethernet switching
+- Cisco IOS
+- Network configuration
+- Network troubleshooting
+- IT infrastructure
+
+---
+
+## Next Steps
+
+I will continue documenting each module as I complete it, adding notes, important concepts, course activities, and updates to this README.
+
+My goal is to build practical networking knowledge and a portfolio that demonstrates my progress toward an IT apprenticeship and a future career in IT infrastructure and cloud technologies.
