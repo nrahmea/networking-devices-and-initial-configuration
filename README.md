@@ -83,6 +83,55 @@ This module introduced reliable network design, the four characteristics of reli
 
 ---
 
+### 2. Cloud and Virtualization
+
+**Documentation:** [module-02-cloud-and-virtualization.md](./modules/module-02-cloud-and-virtualization.md)
+
+This module covered cloud services, cloud deployment models, dedicated servers, virtualization, server consolidation, virtualization advantages, and hypervisors.
+
+#### Topics Covered
+
+- Cloud computing and data centers
+- SaaS (Software as a Service)
+- PaaS (Platform as a Service)
+- IaaS (Infrastructure as a Service)
+- Public, private, hybrid, and community clouds
+- Dedicated servers
+- Single points of failure
+- Server sprawl
+- Server consolidation
+- Virtual machines (VMs)
+- Hypervisors
+- Type 1 (bare-metal) and Type 2 (hosted) hypervisors
+- Benefits of virtualization
+- Linux installation in a virtual machine
+
+#### Important Concepts
+
+| Concept | Description |
+|---|---|
+| Cloud Computing | Using services and resources provided by a cloud provider. |
+| SaaS | Software as a Service. |
+| PaaS | Platform as a Service. |
+| IaaS | Infrastructure as a Service. |
+| Public Cloud | Cloud services made available to the general population. |
+| Private Cloud | Cloud services intended for a specific organization or entity. |
+| Hybrid Cloud | Two or more separate clouds connected through a single architecture. |
+| Community Cloud | Cloud services designed for the needs of a specific community. |
+| Virtualization | Creating a virtual rather than physical version of a resource, such as a computer. |
+| Server Consolidation | Hosting workloads on fewer physical servers using virtualization. |
+| Hypervisor | A program, firmware, or hardware layer that creates VMs and abstracts physical hardware. |
+| Type 1 Hypervisor | A bare-metal hypervisor installed directly on hardware. |
+| Type 2 Hypervisor | A hosted hypervisor installed on top of an existing operating system. |
+
+#### Course Lab
+
+- Install Linux in a Virtual Machine and Explore the GUI
+  - Install Linux in a VM using desktop virtualization software.
+  - Explore the Linux graphical user interface.
+
+---
+
 ## Skills Developed
 
 ### Network Design
