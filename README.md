@@ -15,7 +15,7 @@ The course consists of 12 modules:
 | Module | Topic | Status |
 |---|---|---|
 | 1 | Network Design | Completed |
-| 2 | Cloud and Virtualization | Not Started |
+| 2 | Cloud and Virtualization | Completed |
 | 3 | Number Systems | Not Started |
 | 4 | Ethernet Switching | Not Started |
 | 5 | Network Layer | Not Started |
