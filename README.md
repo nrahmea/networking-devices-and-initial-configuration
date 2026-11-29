@@ -117,7 +117,8 @@ networking-devices-and-initial-configuration/
 ├── README.md
 │
 └── modules/
-    └── module-01-network-design.md
+    ├── module-01-network-design.md
+    └── module-02-cloud-and-virtualization.md
 ```
 
 ---
@@ -128,7 +129,7 @@ networking-devices-and-initial-configuration/
 
 **Status:** In Progress
 
-I completed Module 1: Network Design and documented the topics covered in an individual Markdown file.
+I completed Modules 1 and 2 and documented the topics covered in individual Markdown files.
 
 This course is helping me develop foundational knowledge in:
 
