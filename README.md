@@ -17,7 +17,7 @@ The course consists of 12 modules:
 | 1 | Network Design | Completed |
 | 2 | Cloud and Virtualization | Completed |
 | 3 | Number Systems | Completed |
-| 4 | Ethernet Switching | Not Started |
+| 4 | Ethernet Switching | Completed |
 | 5 | Network Layer | Not Started |
 | 6 | IPv4 Address Structure | Not Started |
 | 7 | Address Resolution | Not Started |
@@ -170,6 +170,48 @@ This module covered binary, decimal, and hexadecimal number systems and their us
 
 ---
 
+### 4. Ethernet Switching
+
+**Documentation:** [module-04-ethernet-switching.md](./modules/module-04-ethernet-switching.md)
+
+This module explains Ethernet operation in switched networks, including Ethernet standards, frame structure, MAC addressing, and how switches learn and forward frames.
+
+#### Topics Covered
+
+- Ethernet and IEEE 802.3 standards
+- Ethernet operation at OSI Layers 1 and 2
+- Ethernet speeds and media types
+- CSMA/CD and full-duplex switched Ethernet
+- LLC and MAC Data Link sublayers
+- Ethernet II frame fields and sizes
+- EtherType values
+- FCS and CRC error detection
+- MAC address format and OUI
+- Unicast, broadcast, and multicast MAC addresses
+- ARP and IPv6 Neighbor Discovery
+- MAC address learning and forwarding
+- MAC address / CAM tables
+- Known unicast forwarding and unknown unicast flooding
+- Default gateway MAC addressing for remote networks
+- Wireshark frame analysis labs
+
+#### Important Concepts
+
+| Concept | Description |
+|---|---|
+| Ethernet | Common wired LAN technology operating at Layers 1 and 2. |
+| LLC | Identifies upper-layer protocols and connects upper-layer software with lower-layer hardware. |
+| MAC | Handles Layer 2 addressing, encapsulation, and media access functions. |
+| MAC Address | 48-bit address represented using 12 hexadecimal digits. |
+| OUI | First three bytes of a MAC address identifying the registered vendor. |
+| FCS / CRC | Error-detection mechanism used to identify corrupted frames. |
+| MAC Address Table | Maps learned MAC addresses to switch ports. |
+| Known Unicast | A frame forwarded to the port associated with its destination MAC. |
+| Unknown Unicast | A frame flooded out all ports except the incoming port. |
+| Default Gateway | Router whose MAC address is used as the local Ethernet destination for traffic to remote networks. |
+
+---
+
 ## Skills Developed
 
 ### Network Design
@@ -222,7 +264,7 @@ networking-devices-and-initial-configuration/
 
 **Status:** In Progress
 
-I completed Modules 1, 2, and 3 and documented the topics covered in individual Markdown files.
+I completed Modules 1, 2, 3, and 4 and documented the topics covered in individual Markdown files.
 
 This course is helping me develop foundational knowledge in:
 
