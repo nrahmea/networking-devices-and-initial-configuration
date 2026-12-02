@@ -18,7 +18,7 @@ The course consists of 12 modules:
 | 2 | Cloud and Virtualization | Completed |
 | 3 | Number Systems | Completed |
 | 4 | Ethernet Switching | Completed |
-| 5 | Network Layer | Not Started |
+| 5 | Network Layer | Completed |
 | 6 | IPv4 Address Structure | Not Started |
 | 7 | Address Resolution | Not Started |
 | 8 | IP Addressing Services | Not Started |
@@ -212,6 +212,55 @@ This module explains Ethernet operation in switched networks, including Ethernet
 
 ---
 
+### 5. Network Layer
+
+**Documentation:** [module-05-network-layer.md](./modules/module-05-network-layer.md)
+
+This module explains how the network layer (OSI Layer 3) enables end-to-end communication across networks. It covers the four network-layer operations, the characteristics of IP, IPv4 packet header fields, and the IPv6 packet header.
+
+#### Topics Covered
+
+- Network layer and OSI Layer 3
+- IPv4 and IPv6 as principal network-layer communication protocols
+- OSPF and ICMP as examples of other network-layer protocols
+- Addressing end devices, encapsulation, routing and de-encapsulation
+- IP encapsulation and packet forwarding
+- Connectionless, best-effort and media-independent characteristics of IP
+- Maximum Transmission Unit (MTU)
+- IPv4 header structure and important fields
+- Differentiated Services (DS), DSCP and ECN
+- Time to Live (TTL) and ICMP Time Exceeded messages
+- IPv4 Protocol field values for ICMP, TCP and UDP
+- IPv4 Header Checksum
+- IPv4 fragmentation fields: Identification, Flags and Fragment Offset
+- IPv4 limitations: address depletion, limited end-to-end connectivity and NAT-related complexity
+- IPv6 128-bit addressing and address-space expansion
+- IPv6 fixed 40-byte base header
+- IPv6 Traffic Class, Flow Label, Payload Length, Next Header and Hop Limit
+- IPv6 extension headers and fragmentation behavior
+- Wireshark packet-header observation activities
+
+#### Important Concepts
+
+| Concept | Description |
+|---|---|
+| Network Layer | OSI Layer 3; enables communication between hosts across networks. |
+| Encapsulation | Adds an IP header to transport-layer data to create an IP packet. |
+| Routing | Directs packets toward destination networks and hosts. |
+| De-encapsulation | Removes the IP header at the destination network layer. |
+| Connectionless | IP does not establish a dedicated end-to-end connection before sending packets. |
+| Best Effort | IP does not guarantee delivery or retransmit lost packets. |
+| Media Independent | IP can be carried over copper, fiber-optic and wireless media. |
+| MTU | Maximum size of the PDU that a medium can transport. |
+| TTL | IPv4 field decreased by each router; the packet is discarded when it reaches zero. |
+| Protocol | IPv4 field identifying the next-level protocol, such as ICMP (1), TCP (6) or UDP (17). |
+| IPv4 Header Checksum | Detects corruption in the IPv4 header. |
+| IPv6 | Uses 128-bit addresses and a fixed 40-byte base header. |
+| Hop Limit | IPv6 field corresponding to IPv4 TTL. |
+| Extension Headers | Optional IPv6 headers placed between the base header and payload. |
+
+---
+
 ## Skills Developed
 
 ### Network Design
@@ -235,6 +284,15 @@ This module explains Ethernet operation in switched networks, including Ethernet
 - Understanding physical and logical addressing
 - Understanding network and host portions of IP addresses
 
+### Network Layer
+
+- Understanding Layer 3 network communication
+- Explaining IP encapsulation, routing and de-encapsulation
+- Distinguishing connectionless, best-effort and media-independent IP behavior
+- Identifying important IPv4 packet header fields
+- Comparing IPv4 and IPv6 packet headers
+- Understanding TTL, Hop Limit, fragmentation and MTU
+
 ### Hierarchical Networking
 
 - Understanding the Access layer
@@ -253,7 +311,10 @@ networking-devices-and-initial-configuration/
 │
 └── modules/
     ├── module-01-network-design.md
-    └── module-02-cloud-and-virtualization.md
+    ├── module-02-cloud-and-virtualization.md
+    ├── module-03-number-systems.md
+    ├── module-04-ethernet-switching.md
+    └── module-05-network-layer.md
 ```
 
 ---
@@ -264,7 +325,7 @@ networking-devices-and-initial-configuration/
 
 **Status:** In Progress
 
-I completed Modules 1, 2, 3, and 4 and documented the topics covered in individual Markdown files.
+I completed Modules 1, 2, 3, 4, and 5 and documented the topics covered in individual Markdown files.
 
 This course is helping me develop foundational knowledge in:
 
@@ -281,6 +342,6 @@ This course is helping me develop foundational knowledge in:
 
 ## Next Steps
 
-I will continue documenting each module as I complete it, adding notes, important concepts, course activities, and updates to this README.
+Next, I will study Module 6: IPv4 Address Structure. I will continue documenting each module as I complete it, adding notes, important concepts, course activities, and updates to this README.
 
 My goal is to build practical networking knowledge and a portfolio that demonstrates my progress toward an IT apprenticeship and a future career in IT infrastructure and cloud technologies.
