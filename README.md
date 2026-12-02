@@ -19,7 +19,7 @@ The course consists of 12 modules:
 | 3 | Number Systems | Completed |
 | 4 | Ethernet Switching | Completed |
 | 5 | Network Layer | Completed |
-| 6 | IPv4 Address Structure | Not Started |
+| 6 | IPv4 Address Structure | Completed |
 | 7 | Address Resolution | Not Started |
 | 8 | IP Addressing Services | Not Started |
 | 9 | Transport Layer | Not Started |
@@ -261,6 +261,40 @@ This module explains how the network layer (OSI Layer 3) enables end-to-end comm
 
 ---
 
+### 6. IPv4 Address Structure
+
+**Documentation:** [module-06-ipv4-address-structure.md](./modules/module-06-ipv4-address-structure.md)
+
+This module explains how an IPv4 address is divided into network and host portions and how a subnet mask identifies that division. It also covers prefix-length notation and the logical AND operation used to determine a host's network address.
+
+#### Topics Covered
+
+- 32-bit hierarchical IPv4 addresses
+- Network and host portions
+- Identifying devices in the same network
+- Purpose and binary structure of a subnet mask
+- Consecutive network bits (1s) and host bits (0s)
+- Prefix length and slash notation
+- Common subnet masks and prefix lengths (/8, /16, /24, /25–/30)
+- Logical AND and its truth table
+- Determining a network address from an IPv4 address and subnet mask
+- Network, host and broadcast address concepts referenced in the course activity
+
+#### Important Concepts
+
+| Concept | Description |
+|---|---|
+| Network Portion | Bits that identify the network; these must match for devices in the same network. |
+| Host Portion | Bits that identify a specific host within the network. |
+| Subnet Mask | Identifies the network and host portions of an IPv4 address. |
+| Prefix Length | Number of 1 bits in a subnet mask, written in slash notation. |
+| Logical AND | Bitwise operation between an IPv4 address and its subnet mask to determine the network address. |
+| Network Address | The result of ANDing the host's IPv4 address with its subnet mask. |
+| Default Gateway | Used by a host to reach remote networks. |
+| DNS Server | Translates domain names into IP addresses. |
+
+---
+
 ## Skills Developed
 
 ### Network Design
@@ -283,6 +317,9 @@ This module explains how the network layer (OSI Layer 3) enables end-to-end comm
 - Distinguishing MAC and IP addresses
 - Understanding physical and logical addressing
 - Understanding network and host portions of IP addresses
+- Understanding the purpose and binary structure of subnet masks
+- Converting subnet masks into prefix-length notation
+- Using logical AND to calculate network addresses
 
 ### Network Layer
 
@@ -314,7 +351,8 @@ networking-devices-and-initial-configuration/
     ├── module-02-cloud-and-virtualization.md
     ├── module-03-number-systems.md
     ├── module-04-ethernet-switching.md
-    └── module-05-network-layer.md
+    ├── module-05-network-layer.md
+    └── module-06-ipv4-address-structure.md
 ```
 
 ---
@@ -325,7 +363,7 @@ networking-devices-and-initial-configuration/
 
 **Status:** In Progress
 
-I completed Modules 1, 2, 3, 4, and 5 and documented the topics covered in individual Markdown files.
+I completed Modules 1, 2, 3, 4, 5, and 6 and documented the topics covered in individual Markdown files.
 
 This course is helping me develop foundational knowledge in:
 
@@ -342,6 +380,6 @@ This course is helping me develop foundational knowledge in:
 
 ## Next Steps
 
-Next, I will study Module 6: IPv4 Address Structure. I will continue documenting each module as I complete it, adding notes, important concepts, course activities, and updates to this README.
+Next, I will study Module 7: Address Resolution. I will continue documenting each module as I complete it, adding notes, important concepts, course activities, and updates to this README.
 
 My goal is to build practical networking knowledge and a portfolio that demonstrates my progress toward an IT apprenticeship and a future career in IT infrastructure and cloud technologies.
