@@ -286,10 +286,10 @@ The number after the slash tells us how many bits belong to the network.
 
 For example:
 
-- \`/27\` means 27 network bits.
-- That leaves \`32 - 27 = 5\` host bits.
-- \`/23\` means 23 network bits.
-- That leaves \`32 - 23 = 9\` host bits.
+- `/27` means 27 network bits.
+- That leaves `32 - 27 = 5` host bits.
+- `/23` means 23 network bits.
+- That leaves `32 - 23 = 9` host bits.
 
 The remaining host bits are used for addresses inside the subnet.
 
@@ -317,14 +317,14 @@ There are two special addresses in every ordinary IPv4 subnet:
 
 Neither is assigned to an ordinary computer. That is why we subtract 2.
 
-For a \`/27\`:
+For a `/27`:
 
 1. There are 5 host bits left.
 2. Five bits give 32 total addresses.
 3. Remove the network address and broadcast address.
 4. There are **30 usable host addresses**.
 
-For a \`/23\`:
+For a `/23`:
 
 1. There are 9 host bits left.
 2. Nine bits give 512 total addresses.
@@ -346,38 +346,38 @@ The **subnet increment** tells you where one subnet starts and the next one star
 
 Use this calculation:
 
-\`\`\`
+```
 256 - the changing part of the subnet mask
-\`\`\`
+```
 
 Examples:
 
-- For \`/27\`, the mask is \`255.255.255.224\`. The increment is \`256 - 224 = 32\`.
-- For \`/23\`, the mask is \`255.255.254.0\`. The increment is \`256 - 254 = 2\`.
+- For `/27`, the mask is `255.255.255.224`. The increment is `256 - 224 = 32`.
+- For `/23`, the mask is `255.255.254.0`. The increment is `256 - 254 = 2`.
 
-The changing part is called the **interesting octet**. For \`/27\`, it is the fourth number (224). For \`/23\`, it is the third number (254).
+The changing part is called the **interesting octet**. For `/27`, it is the fourth number (224). For `/23`, it is the third number (254).
 
 ### 7.5 Worked example: /27
 
 We have this computer:
 
-\`\`\`
+```
 IP address:  192.168.44.161
 Subnet mask: 255.255.255.224
 Prefix:      /27
-\`\`\`
+```
 
 **Step 1: Find the increment.**
 
-\`\`\`
+```
 256 - 224 = 32
-\`\`\`
+```
 
 **Step 2: Count up in steps of 32.**
 
-\`\`\`
+```
 0, 32, 64, 96, 128, 160, 192, 224
-\`\`\`
+```
 
 **Step 3: Find where 161 fits.**
 
@@ -398,29 +398,29 @@ That's all we need to find the subnet for this IP.
 
 We have this computer:
 
-\`\`\`
+```
 IP address:  172.16.98.250
 Subnet mask: 255.255.254.0
 Prefix:      /23
-\`\`\`
+```
 
 **Step 1: Find the increment.**
 
 Look at the third number in the subnet mask: 254.
 
-\`\`\`
+```
 256 - 254 = 2
-\`\`\`
+```
 
 **Step 2: Count in steps of 2.**
 
-\`\`\`
+```
 ... 96, 98, 100, 102, 104 ...
-\`\`\`
+```
 
 **Step 3: Find the pair containing 98.**
 
-A \`/23\` subnet covers two third-octet numbers. The subnet starting at 98 includes **98 and 99**.
+A `/23` subnet covers two third-octet numbers. The subnet starting at 98 includes **98 and 99**.
 
 | Address type | Address |
 |---|---|
@@ -429,7 +429,7 @@ A \`/23\` subnet covers two third-octet numbers. The subnet starting at 98 inclu
 | Last usable address | 172.16.99.254 |
 | Broadcast address | 172.16.99.255 |
 
-The next subnet starts at \`172.16.100.0\`.
+The next subnet starts at `172.16.100.0`.
 
 ### 7.7 How do I know if two computers are on the same subnet?
 
@@ -452,12 +452,12 @@ The first two computers are on the same subnet. The third is not.
 
 This is a different type of question. It tells you how many smaller subnets you need.
 
-Example: divide \`192.168.100.0/24\` into 16 subnets.
+Example: divide `192.168.100.0/24` into 16 subnets.
 
 1. You need 16 subnets.
 2. Borrow 4 bits, because 4 borrowed bits create 16 subnets.
-3. Add those 4 bits to the original prefix: \`/24 + 4 = /28\`.
-4. A \`/28\` leaves 4 host bits.
+3. Add those 4 bits to the original prefix: `/24 + 4 = /28`.
+4. A `/28` leaves 4 host bits.
 5. Four host bits give 16 total addresses. Take away the network and broadcast addresses: **14 usable addresses per subnet**.
 
 **Answer: 16 subnets, with 14 usable host addresses in each subnet.**
