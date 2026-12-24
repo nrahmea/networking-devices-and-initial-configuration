@@ -20,12 +20,12 @@ The course consists of 12 modules:
 | 4 | Ethernet Switching | Completed |
 | 5 | Network Layer | Completed |
 | 6 | IPv4 Address Structure | Completed |
-| 7 | Address Resolution | Not Started |
-| 8 | IP Addressing Services | Not Started |
-| 9 | Transport Layer | Not Started |
-| 10 | The Cisco IOS Command Line | Not Started |
-| 11 | Build a Small Cisco Network | Not Started |
-| 12 | ICMP | Not Started |
+| 7 | Address Resolution | Completed |
+| 8 | IP Addressing Services | Completed |
+| 9 | Transport Layer | Completed |
+| 10 | The Cisco IOS Command Line | Completed |
+| 11 | Build a Small Cisco Network | Completed |
+| 12 | ICMP | Completed |
 
 ---
 
@@ -295,6 +295,125 @@ This module explains how an IPv4 address is divided into network and host portio
 
 ---
 
+### 7. Address Resolution
+
+**Documentation:** [module-07-address-resolution.md](./modules/module-07-address-resolution.md)
+
+This module explains how devices use ARP to discover the MAC address associated with an IPv4 address on the local network, and how address resolution works when communicating with remote networks.
+
+#### Topics Covered
+
+- Purpose of ARP and the ARP cache
+- ARP requests, replies, and Ethernet broadcast behavior
+- Resolving a local destination versus sending traffic to a default gateway
+- Dynamic and static ARP entries
+- Viewing and clearing ARP cache entries
+- ARP spoofing / poisoning and its security implications
+- IPv6 Neighbor Discovery as the address-resolution process for IPv6
+- Packet Tracer ARP table and Wireshark ARP traffic activities
+
+---
+
+### 8. IP Addressing Services
+
+**Documentation:** [module-08-ip-addressing-services.md](./modules/module-08-ip-addressing-services.md)
+
+This module covers two services that make network addressing easier: DNS translates names into IP addresses, while DHCP automatically provides network configuration to clients.
+
+#### Topics Covered
+
+- DNS purpose and Fully Qualified Domain Names (FQDNs)
+- DNS resource records, including A, AAAA, NS, and MX
+- DNS message format, caching, and the DNS hierarchy
+- Using `nslookup` to investigate names, addresses, DNS servers, and mail servers
+- Observing DNS resolution in a lab
+- DHCP pools, dynamic addressing, and leases
+- DHCPv4 operation and the DORA sequence (Discover, Offer, Request, Acknowledge)
+- DHCPACK, DHCPNAK, and lease renewal
+- DHCPv6 and how it differs from DHCPv4
+
+---
+
+### 9. Transport Layer
+
+**Documentation:** [module-09-transport-layer.md](./modules/module-09-transport-layer.md)
+
+This module explains how the transport layer supports communication between applications on different devices. It compares TCP's reliability features with UDP's lower-overhead approach.
+
+#### Topics Covered
+
+- Transport-layer responsibilities, segmentation, and reassembly
+- TCP and UDP characteristics and use cases
+- Source and destination port numbers
+- Sockets, socket pairs, and common application ports
+- Using `netstat` to view network connections
+- TCP three-way handshake and session termination
+- TCP sequence numbers, acknowledgements, retransmission, and SACK
+- Flow control, sliding windows, Maximum Segment Size (MSS), and congestion avoidance
+- UDP communication and datagram handling
+- Packet Tracer activity observing TCP, UDP, HTTP, FTP, DNS, and email traffic
+
+---
+
+### 10. The Cisco IOS Command Line
+
+**Documentation:** [module-10-cisco-ios-command-line.md](./modules/module-10-cisco-ios-command-line.md)
+
+This module introduces the Cisco IOS Command Line Interface (CLI), including how to navigate command modes, understand command syntax, use built-in help, and inspect device information.
+
+#### Topics Covered
+
+- User EXEC, Privileged EXEC, Global Configuration, and Interface Configuration modes
+- Moving between IOS modes and recognising command prompts
+- Context-sensitive help with `?`, Tab completion, and command abbreviations
+- IOS command structure and syntax notation
+- CLI editing shortcuts and handling paginated output
+- Recognising incomplete, ambiguous, and invalid commands
+- Using `show` commands to inspect running configuration, interfaces, ARP, routes, protocols, and IOS version
+- Packet Tracer activities for navigating IOS and using show commands
+
+---
+
+### 11. Build a Small Cisco Network
+
+**Documentation:** [module-11-build-a-small-cisco-network.md](./modules/module-11-build-a-small-cisco-network.md)
+
+This module applies IOS configuration skills to a small network. It covers basic switch and router setup, secure management access, SSH, and default gateways.
+
+#### Topics Covered
+
+- Basic switch configuration and management through an SVI
+- Initial router settings and interface activation with `no shutdown`
+- Running configuration versus startup configuration
+- Console and privileged EXEC passwords
+- Password encryption and secure device access
+- Configuring SSH with a domain name, local user, RSA keys, and VTY lines
+- Why SSH is preferred over Telnet
+- Default gateways on end hosts and Layer 2 switches
+- Packet Tracer labs for basic connectivity, router setup, SSH, and default-gateway troubleshooting
+
+---
+
+### 12. ICMP
+
+**Documentation:** [module-12-icmp.md](./modules/module-12-icmp.md)
+
+This module focuses on testing and troubleshooting network connectivity with ICMP. It explains how ping checks reachability and how traceroute reveals the path packets take through a network.
+
+#### Topics Covered
+
+- ICMPv4 and ICMPv6 informational and error messages
+- Echo Request and Echo Reply for host reachability
+- Destination Unreachable and Time Exceeded messages
+- ICMPv6 Neighbor Discovery messages: RS, RA, NS, and NA
+- Using `ping` to test loopback, default gateway, and remote-host connectivity
+- Using `traceroute` / `tracert` to identify network hops
+- TTL in IPv4 and Hop Limit in IPv6
+- Interpreting round-trip time, timeouts, and possible ICMP filtering
+- Packet Tracer labs for IPv4/IPv6 addressing verification, ping and traceroute testing, and correcting connectivity problems
+
+---
+
 ## Skills Developed
 
 ### Network Design
@@ -352,7 +471,13 @@ networking-devices-and-initial-configuration/
     ├── module-03-number-systems.md
     ├── module-04-ethernet-switching.md
     ├── module-05-network-layer.md
-    └── module-06-ipv4-address-structure.md
+    ├── module-06-ipv4-address-structure.md
+    ├── module-07-address-resolution.md
+    ├── module-08-ip-addressing-services.md
+    ├── module-09-transport-layer.md
+    ├── module-10-cisco-ios-command-line.md
+    ├── module-11-build-a-small-cisco-network.md
+    └── module-12-icmp.md
 ```
 
 ---
@@ -363,7 +488,7 @@ networking-devices-and-initial-configuration/
 
 **Status:** In Progress
 
-I completed Modules 1, 2, 3, 4, 5, and 6 and documented the topics covered in individual Markdown files.
+I completed **all 12 modules** and documented Modules 1–12 in individual Markdown files. Modules 7–12 are now marked as completed in the course overview above.
 
 This course is helping me develop foundational knowledge in:
 
@@ -380,6 +505,6 @@ This course is helping me develop foundational knowledge in:
 
 ## Next Steps
 
-Next, I will study Module 7: Address Resolution. I will continue documenting each module as I complete it, adding notes, important concepts, course activities, and updates to this README.
+The learning notes for all 12 course modules are now documented. My next step is to review the material and continue with the remaining course assessment activities, including the checkpoint exam and course final exam.
 
 My goal is to build practical networking knowledge and a portfolio that demonstrates my progress toward an IT apprenticeship and a future career in IT infrastructure and cloud technologies.
